@@ -1,5 +1,8 @@
 # Chalé Pousada — Refúgio na Serra da Mantiqueira 🌲🏡
 
+![Hero Screenshot](hero-screenshot.png)
+
+
 Este é o website institucional do **Chalé Toca do Lobo**, um refúgio de alto padrão localizado na Serra da Mantiqueira. O projeto apresenta uma experiência interativa premium, com animações e efeitos de scroll sofisticados para destacar o conforto, a natureza e as experiências de bem-estar exclusivas oferecidas na estadia.
 
 ---
