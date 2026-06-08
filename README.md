@@ -1,47 +1,55 @@
-# <img src="banner.jpg" align="center" alt="banner"/>
+# Chalé Pousada — Refúgio na Serra da Mantiqueira 🌲🏡
 
-Source code for my personal portfolio, musabhassan.com
+Este é o website institucional do **Chalé Toca do Lobo**, um refúgio de alto padrão localizado na Serra da Mantiqueira. O projeto apresenta uma experiência interativa premium, com animações e efeitos de scroll sofisticados para destacar o conforto, a natureza e as experiências de bem-estar exclusivas oferecidas na estadia.
 
-[![Visit Live Site](https://img.shields.io/badge/Visit%20Live%20Site-222224?style=for-the-badge)](https://musabhassan.com)
+---
 
-### Source Information
+## 🛠️ Tecnologias Utilizadas
 
-This website is built with
+O projeto foi construído usando ferramentas modernas do ecossistema front-end para proporcionar uma interface leve, rápida e com transições fluidas:
 
-- [SvelteKit (Frontend Framework)](https://kit.svelte.dev/)
-- [Slickscroll (Scroll Effects)](https://github.com/Musab-Hassan/slickscrolljs)
-- [Anime (Animations)](https://github.com/juliangarnier/anime)
-- [Three.js (3D Effects)](https://github.com/mrdoob/three.js/)
-- [Firebase (Hosting)](https://firebase.google.com/docs/hosting)
+*   **[SvelteKit](https://kit.svelte.dev/)** — Framework principal para estruturação das rotas, renderização e performance.
+*   **[Vite](https://vite.dev/)** + **TypeScript** — Ambiente de build rápido e tipagem segura.
+*   **[Slickscroll](https://github.com/Musab-Hassan/slickscrolljs)** — Biblioteca para efeitos avançados de rolagem e suavização (inertia scroll).
+*   **[Anime.js](https://github.com/juliangarnier/anime)** — Engine de animação javascript de alta performance para transições de elementos da página.
+*   **[Three.js](https://github.com/mrdoob/three.js/)** — Para integração de elementos interativos e efeitos 3D na interface.
+*   **[Firebase Hosting](https://firebase.google.com/docs/hosting)** — Configurações prontas para deploy e hospedagem na nuvem da Google.
 
-This is the source for version 2+. Version 1.0, the one built with jQuery is in the [v1 branch](https://github.com/Musab-Hassan/musabhassan.com/tree/v1).
+---
 
-### Developing
+## ✨ Funcionalidades e Diferenciais do Site
 
-The site is just a regular SvelteKit project, with ssr disabled.
+*   **Experiência de Estadia de Luxo:** Seções imersivas detalhando os principais espaços do chalé (Sala da Lareira, Quarto de Vidro, Deck do Ofurô, Banho de Imersão).
+*   **Scroll Inercial Suave:** Integração do Slickscroll para transições de página fluidas.
+*   **Galeria Interativa e Atrações:** Exibição dinâmica de fotos e pontos de atração da Serra da Mantiqueira em WebP otimizado.
+*   **Seção de Agendamento (Booking):** Interface interativa para cotações e reservas de estadias.
+*   **Pronto para Deploy:** Configurado com Firebase para publicação rápida e hospedagem global estável.
 
-For development, start the vite development server:
+---
 
+## 🚀 Como Executar o Projeto Localmente
+
+Siga o guia rápido abaixo para rodar a aplicação em seu ambiente local:
+
+### 1. Instalação de Dependências
+Abra o seu terminal na pasta do projeto e execute:
+```bash
+npm install
+```
+
+### 2. Rodando o Servidor de Desenvolvimento
+Inicie o servidor local do Vite:
 ```bash
 npm run dev
 ```
+O endereço local será fornecido pelo console (geralmente `http://localhost:5173`).
 
-*Note: Due to migration from Rollup, HMR breaks the site. You have to do a full reload if you modify any components or TS files.*
-
-For production, build the site:
-
+### 3. Build de Produção
+Para criar a build otimizada da landing page estática:
 ```bash
 npm run build
 ```
-
-### Contributing
-
-You can fork this repo and modify it however I wont really be accepting pull requests due to the nature of the website being based on "taste" and a showcase of my work.
-
-If you decide to use this site for your own commercial work, replace my personal logos with yours.
-
-Please don't use my personal logos as yours.
-
-### License
-
-Mozilla Public License 2.0 License.
+Para pré-visualizar a build de produção localmente:
+```bash
+npm run preview
+```

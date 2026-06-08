@@ -160,7 +160,7 @@
 							bind:this={ workItems[i] }>
 
 							<div class="img-wrapper">
-								{#await loadImage(`assets/imgs/work-back/${item.id}/cover.jpg`) then src}
+								{#await loadImage(`assets/imgs/work-back/${item.id}/cover.webp`) then src}
 									<img bind:this={images[i]} src="{src}" ondragstart={(e) => {e.preventDefault()}} draggable="false" alt="{item.title} Background">
 								{/await}
 							</div>
@@ -197,7 +197,7 @@
 											delay: (i*30)+450,
 											reverse: true
 										}}>
-										view
+										ver
 									</button>
 								</div>
 							{/await}
@@ -261,7 +261,7 @@
 						<div class="roles">
 							<div class="wrapper">
 								<div in:maskSlideIn={{reverse: true}} out:maskSlideOut>
-									<p class="descriptor">Role</p>
+									<p class="descriptor">Função</p>
 								</div>
 								<ul in:maskSlideIn={{ reverse: true, delay: 100 }} out:maskSlideOut>
 									{#each dataState.workData![currentActive].roles as role}

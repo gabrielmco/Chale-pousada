@@ -6,7 +6,11 @@
 	import { devMsg, fetchJsonData } from "$lib/utils";
 	import HomeSection from "$lib/sections/home.svelte";
 	import WorkSection from "$lib/sections/work.svelte";
+	import ExperiencesSection from "$lib/sections/experiences.svelte";
+	import AttractionsSection from "$lib/sections/attractions.svelte";
 	import AboutSection from "$lib/sections/about.svelte";
+	import FeedbacksSection from "$lib/sections/feedbacks.svelte";
+	import BookingSection from "$lib/sections/booking.svelte";
 	import NavComponent from "$lib/components/nav.svelte"
 	import Footer from "$lib/components/footer.svelte";
 	import CursorDot from "$lib/components/cursor-dot.svelte"
@@ -65,7 +69,11 @@
 	<!-- page sections -->
 	<HomeSection></HomeSection>
 	<WorkSection></WorkSection>
+	<ExperiencesSection></ExperiencesSection>
+	<AttractionsSection></AttractionsSection>
 	<AboutSection></AboutSection>
+	<FeedbacksSection></FeedbacksSection>
+	<BookingSection></BookingSection>
 	<Footer></Footer>
 </div>
 

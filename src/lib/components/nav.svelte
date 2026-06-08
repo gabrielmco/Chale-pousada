@@ -62,9 +62,9 @@
 			<button class="interactive clickable"
 				onclick={() => navigate(scrollAnchorState.home!)}>
 
-				<img src="assets/imgs/logo.svg"
+				<img src="assets/imgs/ai-logo.webp"
 					class="logo-icon"
-					alt="Logo"
+					alt="Abrigo da Névoa"
 					draggable="false"
 					use:introAnimation={{ delay: 1000 }}>
 			</button>
@@ -80,7 +80,7 @@
 								class="interactive clickable"
 								onclick={() => navigate(scrollAnchorState.home!)} 
 								in:mobileTransitionSwitcher={{ delay: 200 }}>
-								Home
+								Início
 							</button>
 						</li>
 						<li use:introAnimation={{ delay: 1100 }}>
@@ -88,22 +88,51 @@
 								class="interactive clickable"
 								onclick={() => navigate(scrollAnchorState.work!)} 
 								in:mobileTransitionSwitcher={{ delay: 250 }}>
-								<p>Work</p>
+								<p>Espaços</p>
+							</button>
+						</li>
+						<li use:introAnimation={{ delay: 1150 }}>
+							<button 
+								class="interactive clickable"
+								onclick={() => navigate(scrollAnchorState.experiences!)} 
+								in:mobileTransitionSwitcher={{ delay: 280 }}>
+								Vivências
 							</button>
 						</li>
 						<li use:introAnimation={{ delay: 1200 }}>
 							<button 
 								class="interactive clickable"
+								onclick={() => navigate(scrollAnchorState.attractions!)} 
+								in:mobileTransitionSwitcher={{ delay: 310 }}>
+								Guia Local
+							</button>
+						</li>
+						<li use:introAnimation={{ delay: 1250 }}>
+							<button 
+								class="interactive clickable"
 								onclick={() => navigate(scrollAnchorState.about!)} 
-								in:mobileTransitionSwitcher={{ delay: 300 }}>
-								About
+								in:mobileTransitionSwitcher={{ delay: 340 }}>
+								Manifesto
+							</button>
+						</li>
+						<li use:introAnimation={{ delay: 1300 }}>
+							<button 
+								class="interactive clickable"
+								onclick={() => navigate(scrollAnchorState.feedbacks!)} 
+								in:mobileTransitionSwitcher={{ delay: 370 }}>
+								Opiniões
+							</button>
+						</li>
+						<li use:introAnimation={{ delay: 1350 }}>
+							<button 
+								class="interactive clickable"
+								onclick={() => navigate(scrollAnchorState.booking!)} 
+								in:mobileTransitionSwitcher={{ delay: 400 }}>
+								Reservas
 							</button>
 						</li>
 						<li class="mobile">
-							<a href="mailto:musab@musabhassan.com" target="_blank" in:mobileTransitionSwitcher={{ delay: 350 }}>Contact</a>
-						</li>
-						<li use:introAnimation={{ delay: 1300 }}>
-							<a href="https://github.com/Musab-Hassan" target="_blank" in:mobileTransitionSwitcher={{ delay: 400 }}>Github</a>
+							<a href="mailto:concierge@abrigodanevoa.com.br" target="_blank" in:mobileTransitionSwitcher={{ delay: 430 }}>Concierge</a>
 						</li>
 					{/key}
 				</ul>

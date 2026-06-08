@@ -1,91 +1,82 @@
 [
     {
-        "id": "marymount",
-        "title": "Marymount Paris",
+        "id": "living-room",
+        "title": "Sala da Lareira",
         "details": {
-            "description": "An enterprise grade dyanamic full stack application with a content management system for the Marymount International School, Paris.",
-            "summary": "Web Application"
+            "description": "Espaço integrado com lareira suspensa metálica, paredes em madeira carbonizada shou sugi ban, mobiliário autoral brasileiro em couro cru e grandes panos de vidro que emolduram a mata.",
+            "summary": "Área Social e Conforto"
         },
         "roles": [
-            "UI/UX Designer",
-            "Full-Stack Developer"
+            "Lareira Suspensa",
+            "Mobiliário Autoral",
+            "Madeira Carbonizada"
         ],
         "links": [
             {
                 "type": "web",
-                "text": "Visit Site",
-                "link": "https://marymount.fr"
+                "text": "Reservar Estadia",
+                "link": "#booking"
             }
         ]
     },
     {
-        "id": "lcml",
-        "title": "Life-Cycle Managment Laboratory",
+        "id": "master-bedroom",
+        "title": "Quarto de Vidro",
         "details": {
-            "description": "A single page web application for managing research and administrative content for LCML at the University of British Columbia",
-            "summary": "Web Application"
+            "description": "Cama king-size envolta por linho puro, posicionada diretamente sob uma abertura zenital monumental no teto, projetada para dormir contemplando a copa das araucárias e a Via Láctea.",
+            "summary": "Descanso sob as Estrelas"
         },
         "roles": [
-            "UI/UX Designer",
-            "Full-Stack Web Developer"
-        ]
-    },
-    {
-        "id": "v1",
-        "title": "Portfolio v1",
-        "details": {
-            "description": "My personal portfolio website with a full showcase of previous featured projects. Received the Awwwards Honorable Mention.",
-            "summary": "Personal Portfolio"
-        },
-        "date": "May 2021",
-        "roles": [
-            "UI/UX Designer",
-            "Front-end Web Developer"
+            "Teto Solar Panorâmico",
+            "Enxoval de Linho Puro",
+            "Isolamento Acústico"
         ],
         "links": [
             {
                 "type": "web",
-                "text": "Visit Site",
-                "link": "https://v1.musabhassan.com"
+                "text": "Reservar Estadia",
+                "link": "#booking"
             }
         ]
     },
     {
-        "id": "kic",
-        "title": "Kelowna Islamic Center",
+        "id": "outdoor-deck",
+        "title": "Deck do Ofurô",
         "details": {
-            "description": "A multi-platform community platform consisting of mobile apps, a web app, and server-side solutions for Kelowna Islamic Center.",
-            "summary": "Multi-platform Solutions"
+            "description": "Deck suspenso em madeira de lei que avança sobre a encosta do vale. Equipado com um ofurô japonês tradicional aquecido a lenha e uma área rebaixada com fogo de chão.",
+            "summary": "Bem-estar ao Ar Livre"
         },
         "roles": [
-            "UI/UX Designer",
-            "Mobile Developer",
-            "Full-Stack Developer"
+            "Ofurô Aquecido a Lenha",
+            "Fogo de Chão Externo",
+            "Vista Panorâmica do Vale"
         ],
         "links": [
             {
-                "type": "android",
-                "text": "View on Google Play",
-                "link": "https://play.google.com/store/apps/details?id=com.kelownamasjid.android.app"
-            },
-            {
-                "type": "ios",
-                "text": "View on App Store",
-                "link": "https://apps.apple.com/us/app/kelowna-islamic-center/id1479503537?ls=1"
+                "type": "web",
+                "text": "Reservar Estadia",
+                "link": "#booking"
             }
         ]
     },
     {
-        "id": "grillzzy",
-        "title": "Grillzzy Foods",
+        "id": "stone-bath",
+        "title": "Banho de Imersão",
         "details": {
-            "description": "Iconography, branding, and website for a Canadian meat and manufacturing processing start-up",
-            "summary": "Brand Website"
+            "description": "Sala de banho esculpida em rocha basáltica natural. Conta com chuveiros duplos de teto com pressão de água mineral e uma banheira de imersão de rocha com vista para o vale de névoa.",
+            "summary": "Autocuidado Mineral"
         },
         "roles": [
-            "Brand Designer",
-            "Web Designer",
-            "Front-End Web Developer"
+            "Banheira de Basalto",
+            "Ducha Dupla de Teto",
+            "Vista Panorâmica Integrada"
+        ],
+        "links": [
+            {
+                "type": "web",
+                "text": "Reservar Estadia",
+                "link": "#booking"
+            }
         ]
     }
 ]
